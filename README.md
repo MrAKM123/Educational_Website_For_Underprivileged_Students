@@ -33,6 +33,22 @@
 | **Server-Graded Daily Quiz** | Practice MCQs across Physics, Chemistry, Mathematics, and Science with instant answer explanations and saved score history. |
 | **Student Dashboard & Admin Panel** | Track watched lectures, revised notes, and quiz scores; manage student roles safely without ever exposing passwords. |
 
+### Screenshots
+
+<details>
+<summary><strong>Preview 5 screenshots (Login, Home, Lectures, Doubt Box, Daily Quiz)</strong></summary>
+<br>
+
+| Login & 1-Click Demo | Home Page | Lectures (Classes 7–12) |
+| :---: | :---: | :---: |
+| <img src="screenshots/login.png" alt="Login and 1-Click Demo" width="250"> | <img src="screenshots/home.png" alt="Edu4all Home" width="250"> | <img src="screenshots/lectures.png" alt="Free Online Lectures" width="250"> |
+
+| Doubt Chat Box | Daily Quiz |
+| :---: | :---: |
+| <img src="screenshots/doubt-box.png" alt="Doubt Chat Box" width="250"> | <img src="screenshots/daily-quiz.png" alt="Daily Quiz" width="250"> |
+
+</details>
+
 ---
 
 ## Security & Engineering Highlights
@@ -95,6 +111,7 @@ Open `http://localhost:3000`.
 │   ├── index.html
 │   ├── pages/
 │   └── assets/
+├── screenshots/                # App preview screenshots (login, home, lectures, doubt-box, daily-quiz)
 └── docs/
     └── pc-view.png
 ```
