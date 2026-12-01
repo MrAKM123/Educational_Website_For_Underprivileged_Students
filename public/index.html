@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Edu4all — Free Learning for Classes 7 to 12</title>
+  <meta name="description" content="Free NCERT lectures, chapter notes, sample papers, doubt support, and daily quizzes for underprivileged students in Classes 7 to 12.">
+  <link rel="icon" type="image/png" href="/assets/images/icon/favicon.png">
+  <link rel="stylesheet" href="/assets/css/main.css">
+  <script src="/assets/js/app.js" defer></script>
+  <script src="/assets/js/home.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand-link" href="/index.html">
+        <img src="/assets/images/icon/logo2.png" alt="Edu4all Home" width="112" height="36">
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <button id="nav-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-menu">
+          Menu
+        </button>
+        <ul id="primary-menu" class="nav-list">
+          <li><a href="/index.html" aria-current="page">Home</a></li>
+          <li><a href="/pages/lecture.html">Lectures</a></li>
+          <li><a href="/pages/notes.html">Notes</a></li>
+          <li><a href="/pages/doubt.html">Doubt Box</a></li>
+          <li><a href="/pages/quiz.html">Daily Quiz</a></li>
+        </ul>
+      </nav>
+
+      <div id="nav-auth-slot" class="nav-actions">
+        <a href="/pages/login.html" class="btn btn-primary btn-sm">Sign In</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">100% Free · Classes 7 to 12 · NCERT</span>
+          <h1>The beautiful thing about learning is that nobody can take it away from you.</h1>
+          <p class="lead">
+            Edu4all brings structured video lectures, chapter-wise concept notes, solved doubts, and daily practice quizzes to students who deserve quality education regardless of background.
+          </p>
+          <div class="hero-actions">
+            <a href="/pages/lecture.html" class="btn btn-primary">Explore Free Lectures</a>
+            <a href="/pages/login.html" class="btn btn-outline">Create Student Account</a>
+            <a href="https://www.youtube.com/watch?v=KFyrgDO1WXk" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Watch Intro</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img
+            src="/assets/images/extra/spic-3.jpg"
+            alt="Students studying together with books and notebooks"
+            width="640"
+            height="400"
+            fetchpriority="high"
+          >
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Jump straight to your class</h2>
+          <p>Pick your class to view syllabus-aligned video playlists, notes, and practice papers.</p>
+        </div>
+        <div class="class-pills">
+          <a class="class-pill" href="/pages/lecture.html?class=7">Class 7</a>
+          <a class="class-pill" href="/pages/lecture.html?class=8">Class 8</a>
+          <a class="class-pill" href="/pages/lecture.html?class=9">Class 9</a>
+          <a class="class-pill" href="/pages/lecture.html?class=10">Class 10</a>
+          <a class="class-pill" href="/pages/lecture.html?class=11">Class 11</a>
+          <a class="class-pill" href="/pages/lecture.html?class=12">Class 12</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="services_section" class="section section-band">
+      <div class="container">
+        <div class="section-header">
+          <h2>What Edu4all offers</h2>
+          <p>Four core study tools built to stay fast even on mobile data.</p>
+        </div>
+        <div class="cards-grid">
+          <a href="/pages/lecture.html" class="service-card">
+            <img src="/assets/images/icon/online-tutorials.png" alt="" width="56" height="56" loading="lazy">
+            <h3>Free Online Lectures</h3>
+            <p>Curated chapter playlists for Classes 7–12 covering Maths, Science, Physics, and Chemistry.</p>
+          </a>
+          <a href="/pages/notes.html" class="service-card">
+            <img src="/assets/images/icon/papers.jpg" alt="" width="56" height="56" loading="lazy">
+            <h3>Concept Building Notes</h3>
+            <p>Concise chapter summaries and downloadable PDF sample papers for board and school exams.</p>
+          </a>
+          <a href="/pages/doubt.html" class="service-card">
+            <img src="/assets/images/icon/help.png" alt="" width="56" height="56" loading="lazy">
+            <h3>Doubt Chat Box</h3>
+            <p>Post your question or textbook photo, get mentor and peer explanations, and track solved threads.</p>
+          </a>
+          <a href="/pages/quiz.html" class="service-card">
+            <img src="/assets/images/icon/q1.png" alt="" width="56" height="56" loading="lazy">
+            <h3>Daily Quiz</h3>
+            <p>Practice subject-wise MCQs with instant explanations and save your progress to your student dashboard.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="card">
+          <div class="section-header">
+            <h2>Quick search across chapters</h2>
+            <p>Search any topic (e.g., Electrostatics, Trigonometry, Acids, Friction) in our Classes 7–12 notes.</p>
+          </div>
+          <search>
+            <form id="home-search-form" action="/pages/notes.html" method="GET" class="toolbar">
+              <div class="search-box">
+                <label for="home-search" class="visually-hidden">Search chapters or subjects</label>
+                <input
+                  type="search"
+                  id="home-search"
+                  name="q"
+                  placeholder="Search a chapter or topic..."
+                  autocorrect="off"
+                  spellcheck="false"
+                  enterkeyhint="search"
+                >
+                <button type="submit" class="btn btn-primary">Search</button>
+              </div>
+            </form>
+          </search>
+        </div>
+      </div>
+    </section>
+
+    <aside class="quote-strip" aria-label="Study inspiration">
+      <div class="container">
+        <p>“Education is the passport to the future, for tomorrow belongs to those who prepare for it today.”</p>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <img src="/assets/images/icon/logo2.png" alt="Edu4all" class="footer-logo" width="165" height="52" loading="lazy">
+        <div class="social-row">
+          <a href="#" aria-label="Facebook"><img src="/assets/images/icon/fb.png" alt="" width="24" height="24" loading="lazy"></a>
+          <a href="#" aria-label="Instagram"><img src="/assets/images/icon/insta.png" alt="" width="24" height="24" loading="lazy"></a>
+          <a href="#" aria-label="Twitter"><img src="/assets/images/icon/tt.png" alt="" width="24" height="24" loading="lazy"></a>
+          <a href="#" aria-label="YouTube"><img src="/assets/images/icon/ytube.png" alt="" width="24" height="24" loading="lazy"></a>
+          <a href="#" aria-label="LinkedIn"><img src="/assets/images/icon/linkedin.png" alt="" width="24" height="24" loading="lazy"></a>
+        </div>
+        <p>Built by Akash Kumar Maurya for underprivileged students.</p>
+      </div>
+
+      <div>
+        <h3>Platform</h3>
+        <ul class="footer-links">
+          <li><a href="/pages/lecture.html">Free Online Lectures</a></li>
+          <li><a href="/pages/notes.html">Notes &amp; Sample Papers</a></li>
+          <li><a href="/pages/doubt.html">Doubt Chat Box</a></li>
+          <li><a href="/pages/quiz.html">Daily Quiz</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Contact</h3>
+        <div class="footer-contact">
+          <img src="/assets/images/icon/location.png" alt="" width="18" height="18" loading="lazy">
+          <span>Rajkiya Engineering College<br>Kannauj, Uttar Pradesh - 209732</span>
+        </div>
+        <div class="footer-contact">
+          <img src="/assets/images/icon/phone.png" alt="" width="18" height="18" loading="lazy">
+          <span>7860401200</span>
+        </div>
+        <div class="footer-contact">
+          <img src="/assets/images/icon/mail.png" alt="" width="18" height="18" loading="lazy">
+          <span>akashmaurya2905@gmail.com</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

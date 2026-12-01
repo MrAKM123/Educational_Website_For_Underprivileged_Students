@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Dashboard — Edu4all</title>
+  <link rel="icon" type="image/png" href="/assets/images/icon/favicon.png">
+  <link rel="stylesheet" href="/assets/css/main.css">
+  <script src="/assets/js/app.js" defer></script>
+  <script src="/assets/js/dashboard.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand-link" href="/index.html">
+        <img src="/assets/images/icon/logo2.png" alt="Edu4all Home" width="112" height="36">
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <button id="nav-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-menu">
+          Menu
+        </button>
+        <ul id="primary-menu" class="nav-list">
+          <li><a href="/index.html">Home</a></li>
+          <li><a href="/pages/lecture.html">Lectures</a></li>
+          <li><a href="/pages/notes.html">Notes</a></li>
+          <li><a href="/pages/doubt.html">Doubt Box</a></li>
+          <li><a href="/pages/quiz.html">Daily Quiz</a></li>
+        </ul>
+      </nav>
+      <div id="nav-auth-slot" class="nav-actions"></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <h1 id="dash-greeting">Student Dashboard</h1>
+        <p id="dash-subtitle">Track your completed chapters, quiz scores, and profile settings.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div id="dash-stats" class="stats-grid"></div>
+
+        <div class="doubt-layout">
+          <section class="card" aria-labelledby="profile-heading">
+            <h2 id="profile-heading">Your Profile</h2>
+            <form id="profile-form" class="form-stack">
+              <div class="field">
+                <label for="prof-name">Full Name</label>
+                <input type="text" id="prof-name" name="name" minlength="2" maxlength="80" autocomplete="name" required>
+              </div>
+              <div class="field">
+                <label for="prof-email">Email</label>
+                <input type="email" id="prof-email" disabled>
+              </div>
+              <div class="field">
+                <label for="prof-phone">Phone</label>
+                <input type="tel" id="prof-phone" name="phone" autocomplete="tel">
+              </div>
+              <div class="field">
+                <label for="prof-class">Class</label>
+                <select id="prof-class" name="classLevel">
+                  <option value="7">Class 7</option>
+                  <option value="8">Class 8</option>
+                  <option value="9">Class 9</option>
+                  <option value="10">Class 10</option>
+                  <option value="11">Class 11</option>
+                  <option value="12">Class 12</option>
+                </select>
+              </div>
+              <div id="profile-feedback" role="status" aria-live="polite"></div>
+              <button type="submit" class="btn btn-primary">Save Profile</button>
+            </form>
+          </section>
+
+          <section aria-labelledby="history-heading">
+            <h2 id="history-heading">Recent Quiz Attempts</h2>
+            <div tabindex="0" role="region" aria-labelledby="quiz-history-caption" class="table-wrapper">
+              <table class="responsive-table">
+                <caption id="quiz-history-caption">Saved Quiz Scores</caption>
+                <thead>
+                  <tr>
+                    <th scope="col">Subject</th>
+                    <th scope="col">Class</th>
+                    <th scope="col">Score</th>
+                    <th scope="col">Date</th>
+                  </tr>
+                </thead>
+                <tbody id="quiz-history-body"></tbody>
+              </table>
+            </div>
+          </section>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <img src="/assets/images/icon/logo2.png" alt="Edu4all" class="footer-logo" width="165" height="52" loading="lazy">
+        <p>Built by Akash Kumar Maurya for underprivileged students.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
