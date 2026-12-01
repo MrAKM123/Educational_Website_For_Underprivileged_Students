@@ -92,7 +92,7 @@ window.Edu4all = (() => {
       } finally {
         currentUser = null;
         csrfToken = null;
-        window.location.href = '/index.html';
+        window.location.href = '/pages/login.html';
       }
     });
     slot.append(logoutBtn);

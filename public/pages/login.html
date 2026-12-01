@@ -12,28 +12,28 @@
 <body>
   <header class="site-header">
     <div class="header-inner">
-      <a class="brand-link" href="/index.html">
-        <img src="/assets/images/icon/logo2.png" alt="Edu4all Home" width="112" height="36">
+      <a class="brand-link" href="/pages/login.html">
+        <img src="/assets/images/icon/logo2.png" alt="Edu4all" width="112" height="36">
       </a>
-      <nav class="site-nav" aria-label="Primary">
-        <button id="nav-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-menu">
-          Menu
-        </button>
-        <ul id="primary-menu" class="nav-list">
-          <li><a href="/index.html">Home</a></li>
-          <li><a href="/pages/lecture.html">Lectures</a></li>
-          <li><a href="/pages/notes.html">Notes</a></li>
-          <li><a href="/pages/doubt.html">Doubt Box</a></li>
-          <li><a href="/pages/quiz.html">Daily Quiz</a></li>
-        </ul>
-      </nav>
-      <div id="nav-auth-slot" class="nav-actions"></div>
+      <span class="eyebrow">Classes 7–12 · Free Student Portal</span>
     </div>
   </header>
 
   <main class="auth-shell">
     <section class="auth-card" aria-labelledby="auth-heading">
-      <h1 id="auth-heading" class="visually-hidden">Student Account Access</h1>
+      <div class="auth-intro">
+        <h1 id="auth-heading">Welcome to Edu4all</h1>
+        <p>Sign in or create a free student account to access Classes 7–12 lectures, notes, doubts, and quizzes.</p>
+      </div>
+
+      <div class="demo-box">
+        <button type="button" id="demo-login-btn" class="btn btn-primary">
+          Quick Demo Login (1-Click Student Access)
+        </button>
+        <span class="hint">Instant preview as a Demo Student — no signup needed.</span>
+      </div>
+
+      <div class="demo-divider"><span>or sign in / register with email</span></div>
 
       <div class="auth-tabs" role="tablist" aria-label="Authentication mode">
         <button id="tab-login" class="auth-tab" type="button" role="tab" aria-selected="true" aria-controls="panel-login">
@@ -189,21 +189,15 @@
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-grid">
-      <div>
-        <img src="/assets/images/icon/logo2.png" alt="Edu4all" class="footer-logo" width="165" height="52" loading="lazy">
-        <p>Passwords are securely hashed with bcrypt and sessions use HttpOnly cookies.</p>
+    <div class="container footer-bar">
+      <div class="footer-owner">
+        <img src="/assets/images/icon/logo2.png" alt="Edu4all" width="112" height="36" loading="lazy">
+        <p>© 2026 Akash Kumar Maurya · Edu4all</p>
       </div>
-      <div>
-        <h3>Contact</h3>
-        <div class="footer-contact">
-          <img src="/assets/images/icon/location.png" alt="" width="18" height="18" loading="lazy">
-          <span>Rajkiya Engineering College, Kannauj, UP - 209732</span>
-        </div>
-        <div class="footer-contact">
-          <img src="/assets/images/icon/mail.png" alt="" width="18" height="18" loading="lazy">
-          <span>akashmaurya2905@gmail.com</span>
-        </div>
+      <div class="footer-connect">
+        <a href="https://github.com/MrAKM123" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/akash-maurya-ba13362a7" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:akashmaurya2905@gmail.com">akashmaurya2905@gmail.com</a>
       </div>
     </div>
   </footer>

@@ -1,5 +1,7 @@
 # Edu4all
 
+**Live Site:** https://edu4all-c3mq.onrender.com
+
 An educational web platform for underprivileged students in **Classes 7–12**, originally started as a 2nd-year college project by **Akash Kumar Maurya** and upgraded into a full-stack application with real authentication, SQLite persistence, and security hardening.
 
 ## Features

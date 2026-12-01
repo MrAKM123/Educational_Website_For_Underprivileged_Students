@@ -31,13 +31,24 @@ app.use(express.json({ limit: '256kb' }));
 app.use(express.urlencoded({ extended: false, limit: '256kb' }));
 app.use(attachSession);
 
-// Protect authenticated and admin HTML views at the server edge
-app.get('/pages/dashboard.html', (req, res, next) => {
+// Require sign-in before accessing the landing page or any study pages
+function requirePageAuth(req, res, next) {
   if (!req.user) {
-    return res.redirect('/pages/login.html?next=/pages/dashboard.html');
+    const target = req.originalUrl || '/index.html';
+    if (target === '/' || target === '/index.html') {
+      return res.redirect('/pages/login.html');
+    }
+    return res.redirect(`/pages/login.html?next=${encodeURIComponent(target)}`);
   }
   next();
-});
+}
+
+app.get(['/', '/index.html'], requirePageAuth);
+app.get('/pages/lecture.html', requirePageAuth);
+app.get('/pages/notes.html', requirePageAuth);
+app.get('/pages/doubt.html', requirePageAuth);
+app.get('/pages/quiz.html', requirePageAuth);
+app.get('/pages/dashboard.html', requirePageAuth);
 
 app.get('/pages/admin.html', (req, res, next) => {
   if (!req.user) {

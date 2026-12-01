@@ -114,6 +114,27 @@ router.post('/login', authLimiter, (req, res) => {
   });
 });
 
+router.post('/demo', authLimiter, (_req, res) => {
+  const demoRow = db.prepare(
+    `SELECT id, name, email, phone, class_level, role, created_at
+     FROM users
+     WHERE email = 'demo.student@edu4all.local' AND role = 'student'`
+  ).get();
+
+  if (!demoRow) {
+    return res.status(404).json({ error: 'Demo student account is unavailable.' });
+  }
+
+  db.prepare(`UPDATE users SET last_login_at = datetime('now') WHERE id = ?`).run(demoRow.id);
+  const { sessionId, csrfToken } = createSession(demoRow.id);
+  res.cookie(SESSION_COOKIE_NAME, sessionId, getCookieOptions(SESSION_TTL_DAYS * 24 * 60 * 60 * 1000));
+
+  res.json({
+    user: formatSafeUser(demoRow),
+    csrfToken
+  });
+});
+
 router.post('/logout', verifyCsrf, (req, res) => {
   if (req.session) {
     db.prepare('DELETE FROM sessions WHERE id = ?').run(req.session.id);

@@ -3,8 +3,8 @@ document.addEventListener('DOMContentLoaded', async () => {
 
   const session = await refreshSession();
   const params = new URLSearchParams(window.location.search);
-  const rawNext = params.get('next') || '/pages/dashboard.html';
-  const nextUrl = rawNext.startsWith('/pages/') || rawNext === '/index.html' ? rawNext : '/pages/dashboard.html';
+  const rawNext = params.get('next') || '/index.html';
+  const nextUrl = rawNext.startsWith('/pages/') || rawNext === '/index.html' ? rawNext : '/index.html';
 
   if (session.user) {
     window.location.replace(nextUrl);
@@ -32,6 +32,23 @@ document.addEventListener('DOMContentLoaded', async () => {
 
   tabLogin.addEventListener('click', () => switchTab('login'));
   tabRegister.addEventListener('click', () => switchTab('register'));
+
+  const demoBtn = document.getElementById('demo-login-btn');
+  if (demoBtn) {
+    demoBtn.addEventListener('click', async () => {
+      demoBtn.disabled = true;
+      demoBtn.textContent = 'Signing in as Demo Student...';
+      feedback.replaceChildren();
+      try {
+        await apiFetch('/api/auth/demo', { method: 'POST' });
+        window.location.assign(nextUrl);
+      } catch (err) {
+        showFeedback(err.message, 'error');
+        demoBtn.disabled = false;
+        demoBtn.textContent = 'Quick Demo Login (1-Click Student Access)';
+      }
+    });
+  }
 
   const loginForm = document.getElementById('login-form');
   const loginBtn = document.getElementById('login-submit');
@@ -69,7 +86,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     try {
       const data = Object.fromEntries(new FormData(regForm).entries());
       await apiFetch('/api/auth/register', { method: 'POST', body: data });
-      window.location.assign('/pages/dashboard.html');
+      window.location.assign(nextUrl);
     } catch (err) {
       showFeedback(err.message, 'error');
       regBtn.disabled = false;

@@ -93,6 +93,16 @@ function seedInitialData() {
     adminId = existingAdmin.id;
   }
 
+  const demoEmail = 'demo.student@edu4all.local';
+  const existingDemo = db.prepare('SELECT id FROM users WHERE email = ?').get(demoEmail);
+  if (!existingDemo) {
+    const demoHash = bcrypt.hashSync('DemoStudent@2026', 10);
+    db.prepare(
+      `INSERT INTO users (name, email, phone, class_level, role, password_hash)
+       VALUES ('Demo Student', ?, '', 12, 'student', ?)`
+    ).run(demoEmail, demoHash);
+  }
+
   const doubtCount = db.prepare('SELECT COUNT(*) AS count FROM doubts').get().count;
   if (doubtCount === 0) {
     const sampleDoubts = [
