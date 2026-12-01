@@ -4,14 +4,18 @@
 
 **Free, accessible learning platform for underprivileged students in Classes 7–12**
 
-[![Live Site](https://img.shields.io/badge/Live%20Demo-Render-DF2771?style=for-the-badge)](https://edu4all-c3mq.onrender.com)
+### Live Website: [https://edu4all-c3mq.onrender.com](https://edu4all-c3mq.onrender.com)
+
+[![Open Live Site](https://img.shields.io/badge/▶%20OPEN%20LIVE%20WEBSITE-edu4all--c3mq.onrender.com-FA4B37?style=for-the-badge)](https://edu4all-c3mq.onrender.com)
 [![Node.js](https://img.shields.io/badge/Node.js-22%2B-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://nodejs.org/)
 [![Express](https://img.shields.io/badge/Express-4.x-24303A?style=for-the-badge&logo=express&logoColor=white)](https://expressjs.com/)
 [![SQLite](https://img.shields.io/badge/SQLite-node%3Asqlite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)](https://sqlite.org/)
 
-[Open Live App](https://edu4all-c3mq.onrender.com) · **1-Click Demo Student Login** available right on the sign-in screen
-
 </div>
+
+> [!IMPORTANT]
+> **Try it live right now:** **[https://edu4all-c3mq.onrender.com](https://edu4all-c3mq.onrender.com)**
+> Use **Quick Demo Login (1-Click Student Access)** on the sign-in screen to explore immediately *(first load on Render's free tier may take ~30–50s to wake up)*.
 
 ---
 
