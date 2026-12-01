@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<link rel="shortcut icon" type="png" href="assets/images/icon/favicon.png">
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Comaptible" content="IE=edge">
+	<title>Edu4all</title>
+	<meta name="desciption" content="">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="stylesheet" type="text/css" href="assets/css/style.css">
+	<script type="text/javascript" src="assets/js/script.js"></script>
+	<script src="https://code.jquery.com/jquery-3.2.1.js"></script>
+	<script>
+		$(window).on('scroll', function(){
+  			if($(window).scrollTop()){
+  			  $('nav').addClass('black');
+ 			 }else {
+ 		   $('nav').removeClass('black');
+ 		 }
+		})
+	</script>
+</head>
+<body>
+<!-- Navigation Bar -->
+	<header id="header">
+		<nav>
+			<div class="logo"><img src="assets/images/icon/logo2.png" alt="logo"></div>
+			<ul>
+				<li><a class="active" href="">Home</a></li>
+				<li><a href="#services_section">Services</a></li>
+				
+			</ul>
+			<div class="srch"><input type="text" class="search" placeholder="Search here..."><img src="assets/images/icon/search.png" alt="search" onclick=slide()></div>
+			<a class="get-started" href="pages/login.html">Get Started</a>
+			<img src="assets/images/icon/menu.png" class="menu" onclick="sideMenu(0)" alt="menu">
+		</nav>
+		<div class="head-container">
+			<div class="quote">
+				<p>The beautiful thing about learning is that nobody can take it away from you</p>
+				<h5>Education is the process of facilitating learning, or the acquisition of knowledge, skills, values, beliefs, and habits. Educational methods include teaching, training, storytelling, discussion and directed research!</h5>
+				<div class="play">
+					<img src="assets/images/icon/play.png" alt="play"><span><a href="https://www.youtube.com/watch?v=KFyrgDO1WXk" target="_blank">Watch Now</a></span>
+				</div>
+			</div>
+			<div class="svg-image">
+				<img src="assets/images/extra/spic-3.jpg" alt="svg">
+			</div>
+		</div>
+		<div class="side-menu" id="side-menu">
+			<div class="close" onclick="sideMenu(1)"><img src="assets/images/icon/close.png" alt=""></div>
+			<!-- <div class="user">
+				<img src="images/creator/roshan.jpeg" alt="Username">
+				<p>roshank9419</p>
+			</div>
+			<ul>
+				<li><a href="#about_section">About</a></li>
+				<li><a href="#portfolio_section">Portfolio</a></li>
+				<li><a href="#team_section">Team</a></li>
+				<li><a href="#services_section">Services</a></li>
+				<li><a href="#contactus_section">Contact</a></li>
+				<li><a href="#feedBACK">Feedback</a></li>
+			</ul> -->
+		</div>
+	</header>
+
+<!-- SERVICES -->
+	<div class="service-swipe">
+		<div class="diffSection" id="services_section">
+		<center><p style="font-size: 50px; padding: 100px; padding-bottom: 40px; color: #fff;">Services</p></center>
+		</div>
+		<a href="pages/lecture.html"><div class="s-card"><img src="assets/images/icon/online-tutorials.png"><p>Free Online Lectures</p></div></a>
+		<a href="pages/notes.html"><div class="s-card"><img src="assets/images/icon/papers.jpg"><p>Concept Building Notes</p></div></a>
+		<a href="pages/doubt.html"><div class="s-card"><img src="assets/images/icon/help.png"><p>Doubt Chat box</p></div></a>
+		<a href="pages/quiz.html"><div class="s-card"><img src="assets/images/icon/q1.png"><p>Daily Quiz</p></div></a>
+	</div>
+
+
+<!-- Sliding Information -->
+	<marquee style="background: linear-gradient(to right, #FA4B37, #DF2771); margin-top: 5px;" direction="left" onmouseover="this.stop()" onmouseout="this.start()" scrollamount="20"><div class="marqu">“Education is the passport to the future, for tomorrow belongs to those who prepare for it today.” “Your attitude, not your aptitude, will determine your altitude.” “If you think education is expensive, try ignorance.” “The only person who is educated is the one who has learned how to learn …and change.”</div></marquee>
+
+<!-- FOOTER -->
+	<footer>
+		<div class="footer-container">
+			<div class="left-col">
+				<img src="assets/images/icon/logo2.png" style="width: 200px;">
+				<div class="logo"></div>
+				<div class="social-media">
+					<a href="#"><img src="assets/images/icon/fb.png"></a>
+					<a href="#"><img src="assets/images/icon/insta.png"></a>
+					<a href="#"><img src="assets/images/icon/tt.png"></a>
+					<a href="#"><img src="assets/images/icon/ytube.png"></a>
+					<a href="#"><img src="assets/images/icon/linkedin.png"></a>
+				</div><br><br>
+				<p class="rights-text">Copyright © 2023 Akash Kumar Maurya All Rights Reserved.</p>
+				<br><p><img src="assets/images/icon/location.png"> Rajkiya Engineering College<br>Kannauj, Uttar Pradesh-209732</p><br>
+				<p><img src="assets/images/icon/phone.png"> 7860401200<br><img src="assets/images/icon/mail.png">&nbsp;  akashmaurya2905@gmail.com</p>
+			</div>
+	  </div>
+	</footer>
+				
+
+</body>
+</html>
