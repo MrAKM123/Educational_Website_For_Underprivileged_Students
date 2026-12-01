@@ -1,6 +1,16 @@
 # Edu4all
 
+**Live Demo:** https://mrakm123.github.io/Educational_Website_For_Underprivileged_Students/
+
+> **Note:** This is a beginner-level learning website built solely using **HTML**, **CSS**, and **JavaScript** (with no backend or frameworks), created as my **2nd-year college project**.
+
 An educational static website providing free online lectures, concept-building notes, sample papers, a doubt chat box, and a daily quiz.
+
+## Tech Stack
+
+- **HTML** — Page structure and content
+- **CSS** — Styling and layout
+- **JavaScript** — Client-side interactivity (quiz, doubt chat box, login/registration with `localStorage`, and navigation menus)
 
 ## Project Structure
 
