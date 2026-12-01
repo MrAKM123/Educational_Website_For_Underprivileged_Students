@@ -1,31 +1,58 @@
+<div align="center">
+
 # Edu4all
 
-**Live Site:** https://edu4all-c3mq.onrender.com
+**Free, accessible learning platform for underprivileged students in Classes 7–12**
 
-An educational web platform for underprivileged students in **Classes 7–12**, originally started as a 2nd-year college project by **Akash Kumar Maurya** and upgraded into a full-stack application with real authentication, SQLite persistence, and security hardening.
+[![Live Site](https://img.shields.io/badge/Live%20Demo-Render-DF2771?style=for-the-badge)](https://edu4all-c3mq.onrender.com)
+[![Node.js](https://img.shields.io/badge/Node.js-22%2B-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://nodejs.org/)
+[![Express](https://img.shields.io/badge/Express-4.x-24303A?style=for-the-badge&logo=express&logoColor=white)](https://expressjs.com/)
+[![SQLite](https://img.shields.io/badge/SQLite-node%3Asqlite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)](https://sqlite.org/)
 
-## Features
+[Open Live App](https://edu4all-c3mq.onrender.com) · **1-Click Demo Student Login** available right on the sign-in screen
 
-- **Classes 7–12 Lectures & Notes** — NCERT-aligned chapter breakdowns, curated lecture playlists, concise concept summaries, downloadable PDF sample papers, and personal completion tracking.
-- **Persistent Doubt Chat Box** — Ask doubts tagged by class and subject, attach screenshots (PNG/JPG/WebP up to 2 MB), post peer/mentor replies, and mark threads resolved.
-- **Subject-Wise Daily Quiz** — Server-graded MCQs for Physics, Chemistry, Mathematics, and Science with explanations and saved score history.
-- **Student Dashboard & Admin Directory** — Track watched lectures, revised notes, quiz attempts, and manage student accounts without ever exposing passwords.
+</div>
 
-## Security Architecture
+---
 
-- **Password Hashing**: `bcryptjs` (no plaintext passwords stored or returned).
-- **Sessions & Cookies**: Server-side sessions stored in SQLite with `HttpOnly`, `SameSite=Lax`, and `Secure` (production) cookies (`__Host-edu4all_sid`).
-- **CSRF & Request Guards**: Per-session `X-CSRF-Token` verification on mutations, `Sec-Fetch-Site` check, and `express-rate-limit` on auth and API routes.
-- **HTTP Headers & XSS Defense**: `helmet` Content Security Policy (`script-src 'self'`, `object-src 'none'`, `frame-ancestors 'none'`), `Clear-Site-Data` on logout, and safe DOM rendering (`textContent` / `createElement`).
+## About the Project
+
+**Edu4all** started as my **2nd-year college project** at Rajkiya Engineering College, Kannauj, and has evolved into a full-stack web application built to help students from Classes 7 to 12 study NCERT subjects, clear doubts, and practice quizzes without expensive coaching.
+
+### Key Features
+
+| Feature | Description |
+| :--- | :--- |
+| **Gated Student Access & 1-Click Demo** | Secure registration/sign-in required on entry, plus an instant **1-Click Demo Student Login** for quick evaluation. |
+| **Classes 7–12 Lectures & Notes** | NCERT-aligned chapters for Maths, Science, Physics, and Chemistry with curated video playlists, concise summaries, PDF sample papers, and progress tracking. |
+| **Persistent Doubt Chat Box** | Ask doubts tagged by class and subject, attach screenshots (PNG/JPG/WebP up to 2 MB), reply to threads, and mark doubts resolved. |
+| **Server-Graded Daily Quiz** | Practice MCQs across Physics, Chemistry, Mathematics, and Science with instant answer explanations and saved score history. |
+| **Student Dashboard & Admin Panel** | Track watched lectures, revised notes, and quiz scores; manage student roles safely without ever exposing passwords. |
+
+---
+
+## Security & Engineering Highlights
+
+- **Password Hashing**: `bcryptjs` — plaintext passwords are never stored or returned in API responses.
+- **Session Management**: Server-side SQLite sessions with `HttpOnly`, `SameSite=Lax`, and production `Secure` cookies (`__Host-edu4all_sid`), plus `Clear-Site-Data` on logout.
+- **CSRF & Request Guards**: Per-session `X-CSRF-Token` validation (`crypto.timingSafeEqual`), `Sec-Fetch-Site` checks, and `express-rate-limit` on auth and API routes.
+- **XSS & Header Hardening**: Strict `helmet` Content Security Policy (`script-src 'self'`, `object-src 'none'`, `frame-ancestors 'none'`) and safe DOM rendering via `textContent` / `createElement`.
+
+---
 
 ## Tech Stack
 
 - **Backend**: Node.js (`>=22.13`), Express, built-in `node:sqlite`, `bcryptjs`, `helmet`, `express-rate-limit`, `multer`
 - **Frontend**: Semantic HTML5, responsive CSS3, vanilla JavaScript
+- **Hosting**: Render ([render.yaml](./render.yaml))
 
-## Running Locally
+---
+
+## Run Locally
 
 ```bash
+git clone https://github.com/MrAKM123/Educational_Website_For_Underprivileged_Students.git
+cd Educational_Website_For_Underprivileged_Students
 npm install
 cp .env.example .env
 npm start
@@ -33,21 +60,18 @@ npm start
 
 Open `http://localhost:3000`.
 
-### Default Admin Account (Development)
+> Update `ADMIN_EMAIL` and `ADMIN_PASSWORD` in `.env` (or your hosting environment variables) before deploying to production.
 
-Set `ADMIN_EMAIL` and `ADMIN_PASSWORD` in `.env` before first run (defaults in `.env.example` are for local testing only — change `ADMIN_PASSWORD` before deploying).
-
-## Deployment (Render / Railway)
-
-Because Edu4all runs a Node.js backend + SQLite database, deploy it on a Node host such as Render or Railway (rather than static GitHub Pages). A `render.yaml` blueprint is included in the repository root.
+---
 
 ## Project Structure
 
 ```text
 .
-├── server.js                   # Express server, security middleware & static routing
+├── server.js                   # Express server, auth gate, security middleware & static routing
 ├── package.json
-├── render.yaml                 # Render deployment blueprint
+├── render.yaml                 # Render free-tier deployment blueprint
+├── .node-version               # Pins Node 22.14.0 for node:sqlite
 ├── .env.example
 ├── src/
 │   ├── db.js                   # SQLite schema & initial seed data
@@ -63,10 +87,21 @@ Because Edu4all runs a Node.js backend + SQLite database, deploy it on a Node ho
 │       ├── curriculum.js
 │       ├── doubts.js
 │       └── quiz.js
-├── public/                     # Public static frontend served by Express
+├── public/                     # Static frontend served by Express
 │   ├── index.html
 │   ├── pages/
 │   └── assets/
 └── docs/
     └── pc-view.png
 ```
+
+---
+
+## Author
+
+**Akash Kumar Maurya**  
+B.Tech Student, Rajkiya Engineering College, Kannauj
+
+- **GitHub:** [github.com/MrAKM123](https://github.com/MrAKM123)
+- **LinkedIn:** [linkedin.com/in/akash-maurya-ba13362a7](https://www.linkedin.com/in/akash-maurya-ba13362a7)
+- **Email:** [akashmaurya2905@gmail.com](mailto:akashmaurya2905@gmail.com)
